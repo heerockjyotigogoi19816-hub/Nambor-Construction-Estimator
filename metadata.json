@@ -1,0 +1,5 @@
+{
+  "name": "Nambor Construction Estimator",
+  "description": "A comprehensive house construction cost calculator and estimator compliant with IS code thumb rules, featuring detailed BOQ generation, Gantt charts, and cost analysis.",
+  "requestFramePermissions": []
+}
